@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "default": "deny",
+  "rules": [
+    {
+      "effect": "allow",
+      "action": "query",
+      "kind": "chunk",
+      "principal": "synthetic-demo"
+    },
+    {
+      "effect": "allow",
+      "action": "read",
+      "kind": "chunk",
+      "principal": "synthetic-demo"
+    }
+  ]
+}
