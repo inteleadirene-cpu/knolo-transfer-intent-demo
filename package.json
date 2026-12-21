@@ -1,0 +1,1 @@
+{"name":"knolo-transfer-intent","version":"0.2.0","private":true,"type":"module","scripts":{"test":"node --test","demo":"node run.mjs","verify":"node verify.mjs"},"dependencies":{"@knolo/cli":"6.2.11","@knolo/core":"6.2.5","@knolo/mcp":"0.2.4","@modelcontextprotocol/sdk":"1.32.3"}}

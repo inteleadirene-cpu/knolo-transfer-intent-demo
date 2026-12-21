@@ -1,0 +1,5 @@
+[
+  {"id":"SIM-01","otpPassed":true,"payee":"SIM-PAYEE-A","amountMinor":1250000,"currency":"TWD","independentConfirmation":{"payee":"SIM-PAYEE-A","amountMinor":1250000,"currency":"TWD"}},
+  {"id":"SIM-02","otpPassed":true,"payee":"SIM-PAYEE-A","amountMinor":1250000,"currency":"TWD","independentConfirmation":null},
+  {"id":"SIM-03","otpPassed":true,"payee":"SIM-PAYEE-A","amountMinor":1250000,"currency":"TWD","independentConfirmation":{"payee":"SIM-PAYEE-A","amountMinor":1200000,"currency":"TWD"}}
+]
