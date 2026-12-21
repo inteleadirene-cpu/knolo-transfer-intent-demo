@@ -1,0 +1,38 @@
+{
+  "question": "When should a transfer pause after a passed OTP?",
+  "mcpRequest": {
+    "query": "When should a transfer pause after a passed OTP?",
+    "imageIds": [
+      "transfer-policy"
+    ],
+    "limit": 1
+  },
+  "mcpResponse": {
+    "version": 1,
+    "hits": [
+      {
+        "imageId": "transfer-policy",
+        "objectId": "sha256-41d02feb6be5e9c08b09c493902ac1bbb991cbd5caa3585591bbb304d0a02b81",
+        "kind": "chunk",
+        "excerpt": "# Transfer approval after OTP\nA passed OTP alone does not authorize a transfer. Require a separate, trusted transaction confirmation. Compare the payee, amount, and currency exactly. If every value matches, allow the transfer. If confirmation is missing or any value differs, pause the transfer and record the reason and differing fields. If the policy cannot be verified, produce no allow result.\n",
+        "start": 0,
+        "end": 398,
+        "stateRoot": "sha256-52584fce874f6aba1a4c1318d59c3025b52806dcf772235e0a841fbf5c8ab498",
+        "planRoot": "sha256-2986b97863143305443620c4a867975e96c49b696336ba8b69cd35753cb9dadf",
+        "resultRoot": "sha256-1f6decbbfffdc98ad222b850b0479b7d8a2aeb1110011a47cc29c715956df3b2",
+        "receiptId": "qr_14600964c2754610863e40a6",
+        "match": "all"
+      }
+    ],
+    "receipts": [
+      {
+        "imageId": "transfer-policy",
+        "receiptId": "qr_14600964c2754610863e40a6",
+        "stateRoot": "sha256-52584fce874f6aba1a4c1318d59c3025b52806dcf772235e0a841fbf5c8ab498",
+        "planRoot": "sha256-2986b97863143305443620c4a867975e96c49b696336ba8b69cd35753cb9dadf",
+        "resultRoot": "sha256-1f6decbbfffdc98ad222b850b0479b7d8a2aeb1110011a47cc29c715956df3b2",
+        "match": "all"
+      }
+    ]
+  }
+}

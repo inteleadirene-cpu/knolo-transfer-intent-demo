@@ -1,0 +1,15 @@
+✔ matching confirmation (1.455718ms)
+✔ missing confirmation (0.13943ms)
+✔ changed amount (0.088543ms)
+✔ changed payee (0.114782ms)
+✔ changed currency (0.148183ms)
+✔ malformed confirmation (0.071557ms)
+✔ missing OTP (0.100621ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 131.941236

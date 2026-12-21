@@ -1,0 +1,111 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "9df19d62cc74fed9bffc9c26efe401ef0766f5296072901f8b544fbf798a4b27",
+    "stateRoot": "sha256-52584fce874f6aba1a4c1318d59c3025b52806dcf772235e0a841fbf5c8ab498"
+  },
+  "principal": "synthetic-demo",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "kind": "chunk",
+        "principal": "synthetic-demo"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "kind": "chunk",
+        "principal": "synthetic-demo"
+      }
+    ]
+  },
+  "redacted": null,
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_a6b1fb5166d640c9b643a2fb",
+    "createdAt": "2026-12-21T08:24:36.117Z",
+    "imageId": "transfer-policy",
+    "byteSha256": "9df19d62cc74fed9bffc9c26efe401ef0766f5296072901f8b544fbf798a4b27",
+    "stateRoot": "sha256-52584fce874f6aba1a4c1318d59c3025b52806dcf772235e0a841fbf5c8ab498",
+    "caller": {
+      "agentId": "synthetic-demo",
+      "sessionId": "transfer-review-SIM-03"
+    },
+    "query": "When should a transfer pause after a passed OTP?",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 8,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-52584fce874f6aba1a4c1318d59c3025b52806dcf772235e0a841fbf5c8ab498",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 1,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "transfer",
+              "phrase": false
+            },
+            {
+              "text": "pause",
+              "phrase": false
+            },
+            {
+              "text": "passed",
+              "phrase": false
+            },
+            {
+              "text": "otp",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-2986b97863143305443620c4a867975e96c49b696336ba8b69cd35753cb9dadf",
+      "hits": [
+        {
+          "objectId": "sha256-41d02feb6be5e9c08b09c493902ac1bbb991cbd5caa3585591bbb304d0a02b81",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-1f6decbbfffdc98ad222b850b0479b7d8a2aeb1110011a47cc29c715956df3b2"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-52584fce874f6aba1a4c1318d59c3025b52806dcf772235e0a841fbf5c8ab498",
+      "policyRoot": "sha256-8d2e6e03692ce10a811250c95495a9e79da9a164d621a2b4a9076dea69c5f622",
+      "planRoot": "sha256-2986b97863143305443620c4a867975e96c49b696336ba8b69cd35753cb9dadf",
+      "principal": "synthetic-demo",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-41d02feb6be5e9c08b09c493902ac1bbb991cbd5caa3585591bbb304d0a02b81",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-2378ff0947c0a377522c1bee0b985f7a02fafc58da9050ddd864d9fd7edd0ff1"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-41d02feb6be5e9c08b09c493902ac1bbb991cbd5caa3585591bbb304d0a02b81",
+        "start": 0,
+        "end": 398
+      }
+    ],
+    "recordDigest": "sha256-e0ca246f2e764a9cf24824d5372ce130a69d6126f5ad68cb027527ce12d78e7e"
+  }
+}

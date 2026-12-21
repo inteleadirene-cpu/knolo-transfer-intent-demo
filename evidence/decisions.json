@@ -1,0 +1,81 @@
+[
+  {
+    "id": "SIM-01",
+    "input": {
+      "id": "SIM-01",
+      "otpPassed": true,
+      "payee": "SIM-PAYEE-A",
+      "amountMinor": 1250000,
+      "currency": "TWD",
+      "independentConfirmation": {
+        "payee": "SIM-PAYEE-A",
+        "amountMinor": 1250000,
+        "currency": "TWD"
+      }
+    },
+    "outcome": {
+      "decision": "ALLOW",
+      "reason": "INTENT_MATCH",
+      "fields": []
+    },
+    "policyEvidence": {
+      "question": "When should a transfer pause after a passed OTP?",
+      "searchTerms": "When should a transfer pause after a passed OTP?",
+      "receiptId": "qr_14600964c2754610863e40a6",
+      "objectId": "sha256-41d02feb6be5e9c08b09c493902ac1bbb991cbd5caa3585591bbb304d0a02b81",
+      "stateRoot": "sha256-52584fce874f6aba1a4c1318d59c3025b52806dcf772235e0a841fbf5c8ab498"
+    }
+  },
+  {
+    "id": "SIM-02",
+    "input": {
+      "id": "SIM-02",
+      "otpPassed": true,
+      "payee": "SIM-PAYEE-A",
+      "amountMinor": 1250000,
+      "currency": "TWD",
+      "independentConfirmation": null
+    },
+    "outcome": {
+      "decision": "PAUSE",
+      "reason": "INTENT_MISSING",
+      "fields": []
+    },
+    "policyEvidence": {
+      "question": "When should a transfer pause after a passed OTP?",
+      "searchTerms": "When should a transfer pause after a passed OTP?",
+      "receiptId": "qr_20aafe1a676c4e56b95c34b0",
+      "objectId": "sha256-41d02feb6be5e9c08b09c493902ac1bbb991cbd5caa3585591bbb304d0a02b81",
+      "stateRoot": "sha256-52584fce874f6aba1a4c1318d59c3025b52806dcf772235e0a841fbf5c8ab498"
+    }
+  },
+  {
+    "id": "SIM-03",
+    "input": {
+      "id": "SIM-03",
+      "otpPassed": true,
+      "payee": "SIM-PAYEE-A",
+      "amountMinor": 1250000,
+      "currency": "TWD",
+      "independentConfirmation": {
+        "payee": "SIM-PAYEE-A",
+        "amountMinor": 1200000,
+        "currency": "TWD"
+      }
+    },
+    "outcome": {
+      "decision": "PAUSE",
+      "reason": "INTENT_MISMATCH",
+      "fields": [
+        "amountMinor"
+      ]
+    },
+    "policyEvidence": {
+      "question": "When should a transfer pause after a passed OTP?",
+      "searchTerms": "When should a transfer pause after a passed OTP?",
+      "receiptId": "qr_a6b1fb5166d640c9b643a2fb",
+      "objectId": "sha256-41d02feb6be5e9c08b09c493902ac1bbb991cbd5caa3585591bbb304d0a02b81",
+      "stateRoot": "sha256-52584fce874f6aba1a4c1318d59c3025b52806dcf772235e0a841fbf5c8ab498"
+    }
+  }
+]
